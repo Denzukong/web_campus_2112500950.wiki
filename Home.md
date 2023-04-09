@@ -2,7 +2,7 @@ Home Page
 ![image](https://user-images.githubusercontent.com/127705125/230754523-597a7474-e466-438c-b772-958d8fa15cff.png)
 
 Sejarah
-![image](https://user-images.githubusercontent.com/127705125/230754411-e088aa5c-bb7b-4235-b462-469fb2e54de5.png)
+![image](https://user-images.githubusercontent.com/127705125/230754610-e49e4876-f76a-4604-b2ec-436f73060c37.png)
 
 Kelas Reguler (S1 / D3)
 ![image](https://user-images.githubusercontent.com/127705125/230754546-cab63217-9e8f-43a8-842b-8a19e2b4e92c.png)
